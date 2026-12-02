@@ -47,7 +47,8 @@ const App = () => {
         <Navbar expand="lg" className="app-navbar">
           <Container fluid className="app-navbar__inner">
             <Navbar.Brand as={NavLink} to="/" className="app-navbar__brand">
-              Diario
+              <img src="/diario.svg" alt="" className="app-navbar__logo" />
+              <span>Diario</span>
             </Navbar.Brand>
             <Navbar.Toggle aria-controls="app-navbar-nav" />
             <Navbar.Collapse id="app-navbar-nav">
